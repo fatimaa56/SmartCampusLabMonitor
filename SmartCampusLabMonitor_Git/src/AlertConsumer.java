@@ -1,5 +1,6 @@
 public class AlertConsumer extends Thread {
     private SharedBuffer buffer;
+    private static final int HIGH_POWER_THRESHOLD = 300;
     public AlertConsumer(SharedBuffer buffer) {
         this.buffer = buffer;
     }
@@ -9,7 +10,7 @@ public class AlertConsumer extends Thread {
         try {
             Integer value;
             while ((value = buffer.take()) != null) {
-                if (value > 300) {
+            	if (value > HIGH_POWER_THRESHOLD) {
                     System.out.println(
                         "HIGH POWER ALERT! Consumption: "
                         + value + "W"
