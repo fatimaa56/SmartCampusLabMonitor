@@ -1,0 +1,9 @@
+GIT BRANCHING AND MERGING
+
+Branch Name: feature/lab-documentation
+
+Purpose:
+This branch demonstrates Git branching and merging.
+
+The documentation changes will be committed
+on the feature branch and merged into main.
